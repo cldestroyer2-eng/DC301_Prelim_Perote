@@ -1,10 +1,10 @@
 <script setup>
 // import HelloWorld from './components/HelloWorld.vue'
-import DisplayInformation from './Library/DisplayInformation.vue';
-import InteractiveCounter from './Library/InteractiveCounter.vue';
-import ImageDisplay from './Library/ImageDisplay.vue';
-import ListDisplay from './Library/ListDisplay.vue';
-import StatusDisplay from './Library/StatusDisplay.vue';
+import DisplayInformation from './components/DisplayInformation.vue';
+import InteractiveCounter from './components/InteractiveCounter.vue';
+import ImageDisplay from './components/ImageDisplay.vue';
+import ListDisplay from './components/ListDisplay.vue';
+import StatusDisplay from './components/StatusDisplay.vue';
 </script>
 
 <template>
@@ -14,6 +14,7 @@ import StatusDisplay from './Library/StatusDisplay.vue';
     Program="BSIT"
     YearLevel="3"
   />
+  
   <InteractiveCounter />
   <ImageDisplay />
   <ListDisplay />
